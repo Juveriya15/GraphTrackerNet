@@ -1,0 +1,11 @@
+torch>=2.1
+monai>=1.5,<1.6        # 1.6 forces a newer torch; 1.5.x works with torch 2.4 to 2.7
+einops>=0.7
+SimpleITK>=2.2
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+tabulate>=0.9
+psutil>=5.9

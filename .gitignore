@@ -1,0 +1,17 @@
+# data and generated files (datasets cannot be redistributed)
+Datasets/
+outputs/cache/
+outputs/results/runs/
+*.mha
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.pt
+*.pth
+*.log
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
